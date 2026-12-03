@@ -1,6 +1,10 @@
 {
-  "version": "1.0 beta 1",
-  "page": "https://github.com/razintel3-byte/XAnimCopilotPlus/releases",
-  "base": "1.0 beta 1",
-  "notes": "First public beta"
+    "version":  "1.1 beta 1",
+    "page":  "https://github.com/razintel3-byte/XAnimCopilotPlus/releases",
+    "base":  "1.0 beta 1",
+    "notes":  "His hands redone: a movement of its own for every switch, panels in order, real finger and knob movements, smoother. macOS / Linux and Zibo 737 packages. Engine stays on through X-Plane freezes. Installer fixes.",
+    "url":  "https://github.com/razintel3-byte/XAnimCopilotPlus/releases/download/v1.1-beta-1/XAnimCopilotPlus_1.1_beta_1_update.zip",
+    "sha256":  "ce287997c8e3302099e94109bf5570829335045485aebef450ed50204ed62d7d",
+    "size":  8801160,
+    "aircraft_reload":  true
 }
