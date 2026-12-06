@@ -1,10 +1,10 @@
 {
-  "version": "1.1 beta 2",
+  "version": "1.1 beta 3",
   "page": "https://github.com/razintel3-byte/XAnimCopilotPlus/releases",
-  "base": "1.0 beta 1",
-  "notes": "The flight's profile in the copilot bar: your flight drawn as its vertical profile, one round mark per procedure and its checklist (green done, amber running, blue next), a small aircraft gliding to where you are; click a mark to run what is next there.",
-  "url": "https://github.com/razintel3-byte/XAnimCopilotPlus/releases/download/v1.1-beta-2/XAnimCopilotPlus_1.1_beta_2_update.zip",
-  "sha256": "1cc16fd98a5ba6a9eb5d0c9388db363ae587bcdfede194bbb7609aff71d7f93b",
-  "size": 8804703,
-  "aircraft_reload": false
+  "base": "1.1 beta 2",
+  "notes": "Microphones that refuse 16 kHz mono now work (the engine converts the sound itself); install folders with accents; push-to-talk noise level fixed; new 'vertical speed' voice command; no gap at the copilot's waist.",
+  "url": "https://github.com/razintel3-byte/XAnimCopilotPlus/releases/download/v1.1-beta-3/XAnimCopilotPlus_1.1_beta_3_update.zip",
+  "sha256": "117eb03d0353ddc7a870a3092006a36e8825b4b8d990e83cf5a6f0431f687215",
+  "size": 5791100,
+  "aircraft_reload": true
 }
